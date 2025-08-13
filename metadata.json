@@ -1,0 +1,5 @@
+{
+  "name": "AI App Promo Prompt Generator",
+  "description": "Upload a screenshot of your application to generate a detailed, cinematic prompt for AI video generators. This tool helps you create stunning app promo videos by crafting the perfect instructions for AI.",
+  "requestFramePermissions": []
+}
